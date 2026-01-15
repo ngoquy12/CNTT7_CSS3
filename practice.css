@@ -1,0 +1,112 @@
+/* Reset CSS */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+.banner {
+  background-color: #162742;
+  color: #fff;
+  padding: 50px 400px;
+  margin-bottom: 76px;
+}
+
+.block-content {
+}
+
+.tag {
+  height: 40px;
+  background-color: transparent;
+  padding: 0 12px;
+  border: 1px solid #51637d;
+  display: inline-block;
+  line-height: 40px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.slogan {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+.description {
+  width: 665px;
+  line-height: 28px;
+  margin-bottom: 24px;
+}
+
+.button-navigates {
+  margin-bottom: 24px;
+}
+
+.button-primary {
+  height: 50px;
+  padding: 0 20px;
+  background-color: #1a73e8;
+  color: #fff;
+  border-radius: 40px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.reviews {
+}
+
+.card {
+  padding: 24px 16px;
+  border: 1px solid #395378;
+  border-radius: 20px;
+  width: 200px;
+  transition: all 0.3s linear;
+  background-color: #223e68;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.number {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.title {
+}
+
+.main {
+  width: 1500px;
+  margin: 0 auto;
+}
+
+.service-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.service-description {
+}
+
+.service-item {
+  border: 1px solid #dadada;
+  padding: 24px 16px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.tag-hot {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+
+.service-name {
+}
